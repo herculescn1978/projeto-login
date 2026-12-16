@@ -53,3 +53,20 @@ section#login > div#formulario {
     display: block;
     padding: 10px;
 }
+
+div#formulario > form {
+    font-size: 15px;
+}
+
+div#formulario > h1 {
+    text-align: center;
+
+}
+
+div#formulario > p {
+    font-size: 0.8em;
+    
+}
+
+
+
